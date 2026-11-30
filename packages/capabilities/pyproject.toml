@@ -49,7 +49,7 @@ probe-python = ["sqlalchemy>=2.0", "pytest>=8"]
 # route opinion lives in a config-supplied query, so no per-language engine
 # code -- and core discovery stays stdlib-only, this extra is never imported by
 # `capcov gate`.
-treesitter = ["tree-sitter>=0.25,<0.27", "tree-sitter-language-pack>=0.7"]
+treesitter = ["tree-sitter>=0.25,<0.28", "tree-sitter-language-pack>=0.7"]
 #
 # The other two probes (`capcov observe --probe browser|load`) declare no pip
 # extra, for the same reason the SCIP resolver below declares none: their real
